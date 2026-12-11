@@ -7,6 +7,7 @@ import { AttributionCapture } from "@/components/analytics/attribution-capture";
 import { CallRail } from "@/components/analytics/callrail";
 import { AhrefsAnalytics } from "@/components/analytics/ahrefs";
 import { VercelAnalytics } from "@/components/analytics/vercel-analytics";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { ChromeGate } from "@/components/layout/chrome-gate";
 import { ScrollDepth } from "@/components/analytics/scroll-depth";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -90,6 +91,7 @@ export default function RootLayout({
         />
         <AhrefsAnalytics />
         <VercelAnalytics />
+        <SpeedInsights />
         <div className="h-16 lg:hidden" aria-hidden />
       </body>
     </html>
